@@ -1,0 +1,37 @@
+version = 1
+
+[settings]
+hud = true
+hud_style = "icons"
+hud_position = "bottom"
+layout = "dwindle"
+mouse_follows_focus = "window"
+update_channel = "stable"
+
+[settings.gaps]
+inner = 10
+outer = 5
+top = 2
+
+[shortcuts]
+defaults = true
+modifier = "alt"
+
+[shortcuts.bindings]
+# Translated from ~/.aerospace.toml
+"alt+/" = "layout"
+"alt+-" = "resize shrink"
+"alt+=" = "resize grow"
+"alt+tab" = "back-and-forth"
+"alt+." = "move-workspace next"
+"alt+," = "move-workspace prev"
+
+# Direct shortcuts replacing AeroSpace's [mode.service.binding]
+"alt+shift+f" = "float"
+"alt+shift+r" = "retile"
+"alt+shift+b" = "balance"
+
+# Make KakaoTalk open as a floating window
+[[rules]]
+bundle_id = "com.kakao.KakaoTalkMac"
+action = "float"
